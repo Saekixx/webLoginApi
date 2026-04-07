@@ -1,0 +1,6 @@
+@webLoginApi_HostAddress = http://localhost:5173
+
+GET {{webLoginApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

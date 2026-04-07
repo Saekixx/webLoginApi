@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebLoginMVC</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            <div class="container mt-5">
+                <div class="row justify-content-center">
+                    <div class="col-sm-8 col-md-6 col-lg-4">
+                        <div class="card shadow-lg border-0 mt-5">
+                            <div class="card-body p-5">
+                                <div class="text-center mb-4">
+                                    <h1 class="h3 fw-bold">Iniciar Sesión</h1>
+                                    <p class="text-muted">Ingresa tus credenciales para continuar</p>
+                                </div>
+
+                                <form asp-action="Login" asp-controller="Usuario" method="post">
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Correo Electrónico</label>
+                                        <input type="email" class="form-control" name="email" placeholder="example@example.com" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <div class="d-flex justify-content-between">
+                                            <label for="password" class="form-label">Contraseña</label>
+                                        </div>
+                                        <input type="password" class="form-control" name="contrasenia" placeholder="••••••••" required>
+                                    </div>
+
+                                    <div class="d-grid gap-2 mt-4">
+                                        <button type="submit" class="btn btn-primary btn-lg">Entrar</button>
+                                    </div>
+
+                                    <div class="text-center mt-4">
+                                        <p class="small text-muted">
+                                            ¿Aún no estás registrado?
+                                            <br>
+                                            <a href="Registro.html" class="fw-bold text-decoration-none">Crea una cuenta aquí</a>
+                                        </p>
+                                    </div>
+
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+    </footer>
+</body>
+</html>
